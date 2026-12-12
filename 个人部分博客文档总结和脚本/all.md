@@ -2465,7 +2465,7 @@ function loadImg(url) {
     }, time)
   })
 }
-let tmp = new Array(19).fill(0).map((i, d) => d)
+let tmp = new Array(19).map(i => i)
 limitLoad(tmp, loadImg, 3)
 
 <!-- 杰计时装饰器 -->
